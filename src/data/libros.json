@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "titulo": "El Arte de la Guerra",
+    "autor": "Sun Tzu",
+    "categoria": "Filosofía",
+    "descripcion": "Tratado militar y estratégico sobre cómo afrontar conflictos y tomar decisiones"
+  },
+  {
+    "id": 2,
+    "titulo": "El Libro de los Cinco Anillos",
+    "autor": "Miyamoto Musashi",
+    "categoria": "Filosofía",
+    "descripcion": "Texto sobre estrategia y disciplina escrito por el espadachín más famoso de Japón"
+  },
+  {
+    "id": 3,
+    "titulo": "Confieso que he vivido",
+    "autor": "Pablo Neruda",
+    "categoria": "Memorias",
+    "descripcion": "Memorias del poeta donde reflexiona sobre la vida, la política y el sentido de existir"
+  },
+  {
+    "id": 4,
+    "titulo": "La casa de los espíritus",
+    "autor": "Isabel Allende",
+    "categoria": "Novela",
+    "descripcion": "Saga familiar que mezcla lo político con lo espiritual a lo largo de generaciones"
+  },
+  {
+    "id": 5,
+    "titulo": "Meditaciones",
+    "autor": "Marco Aurelio",
+    "categoria": "Filosofía",
+    "descripcion": "Reflexiones personales del emperador romano sobre el estoicismo y cómo vivir bien"
+  }
+]
